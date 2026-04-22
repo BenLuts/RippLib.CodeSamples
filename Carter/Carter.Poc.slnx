@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Carter.Poc.Api/Carter.Poc.Api.csproj" />
+    <Project Path="Carter.Poc.Application/Carter.Poc.Application.csproj" />
+  </Folder>
+  <Folder Name="/tst/">
+    <Project Path="Carter.Poc.Tests/Carter.Poc.Tests.csproj" />
+  </Folder>
+  <Folder Name="/aspire/">
+    <Project Path="Carter.Poc.AppHost/Carter.Poc.AppHost.csproj" />
+    <Project Path="Carter.Poc.ServiceDefaults/Carter.Poc.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>
